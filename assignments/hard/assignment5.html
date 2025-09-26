@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 5 – Multi-Step Form</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    .step { display:none; }
+    .step.active { display:block; }
+    button { margin-top:10px; }
+  </style>
+</head>
+<body>
+  <header><h1>Multi-Step Form</h1></header>
+  <main>
+    <form id="multiForm">
+      <div class="step active">
+        <label>Name:</label><input type="text"><br>
+        <button type="button" onclick="next(1)">Next</button>
+      </div>
+      <div class="step">
+        <label>Email:</label><input type="email"><br>
+        <button type="button" onclick="next(2)">Next</button>
+      </div>
+      <div class="step">
+        <p>Submit your info!</p>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+  <script>
+    let current=0;
+    function next(n){
+      document.querySelectorAll('.step')[current].classList.remove('active');
+      current=n;
+      document.querySelectorAll('.step')[current].classList.add('active');
+    }
+  </script>
+</body>
+</html>

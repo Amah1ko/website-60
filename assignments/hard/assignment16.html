@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 16 – Dashboard</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header><h1>Dashboard with Charts</h1></header>
+  <main>
+    <canvas id="myChart" width="400" height="200"></canvas>
+    <script>
+      new Chart(document.getElementById("myChart"), {
+        type: "bar",
+        data: {
+          labels: ["A","B","C","D"],
+          datasets: [{ label:"Values", data:[12,19,3,5], backgroundColor:"#5cc8ff" }]
+        }
+      });
+    </script>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+</body>
+</html>

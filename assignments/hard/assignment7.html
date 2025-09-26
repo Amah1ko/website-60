@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 7 – Interactive SVG</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header><h1>Interactive SVG</h1></header>
+  <main>
+    <svg width="200" height="200">
+      <circle id="circle" cx="100" cy="100" r="50" fill="#5cc8ff"/>
+    </svg>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+  <script>
+    document.getElementById("circle").addEventListener("mouseover", function(){
+      this.setAttribute("fill","red");
+    });
+    document.getElementById("circle").addEventListener("mouseout", function(){
+      this.setAttribute("fill","#5cc8ff");
+    });
+  </script>
+</body>
+</html>

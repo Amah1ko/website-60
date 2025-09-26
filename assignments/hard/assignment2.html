@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 2 – Responsive Navbar</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    nav { display:flex; justify-content:space-between; align-items:center; background:#1a2438; padding:10px; }
+    .menu { display:flex; gap:15px; }
+    .menu a { color:#5cc8ff; text-decoration:none; }
+    .burger { display:none; flex-direction:column; cursor:pointer; }
+    .burger div { width:25px; height:3px; background:#5cc8ff; margin:4px; }
+    @media (max-width:600px){
+      .menu { display:none; flex-direction:column; background:#111a2e; padding:10px; }
+      .menu.active { display:flex; }
+      .burger { display:flex; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Responsive Navbar</h1></header>
+  <nav>
+    <div class="logo">LOGO</div>
+    <div class="menu" id="menu">
+      <a href="#">Home</a><a href="#">About</a><a href="#">Contact</a>
+    </div>
+    <div class="burger" onclick="document.getElementById('menu').classList.toggle('active')">
+      <div></div><div></div><div></div>
+    </div>
+  </nav>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+</body>
+</html>

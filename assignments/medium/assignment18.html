@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medium Assignment 18 – Modal Popup</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    .modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); }
+    .modal-content { background:#fff; margin:15% auto; padding:20px; width:300px; text-align:center; }
+  </style>
+</head>
+<body>
+  <header><h1>Modal Popup</h1></header>
+  <main>
+    <button onclick="document.getElementById('myModal').style.display='block'">Open Modal</button>
+    <div id="myModal" class="modal">
+      <div class="modal-content">
+        <p>This is a modal popup!</p>
+        <button onclick="document.getElementById('myModal').style.display='none'">Close</button>
+      </div>
+    </div>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+</body>
+</html>

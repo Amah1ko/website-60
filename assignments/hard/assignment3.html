@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 3 – Blog Layout</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    .container { display:grid; grid-template-columns:2fr 1fr; gap:20px; }
+    .post { background:#111a2e; padding:15px; border-radius:8px; }
+    .sidebar { background:#1a2438; padding:15px; border-radius:8px; }
+  </style>
+</head>
+<body>
+  <header><h1>Blog Layout</h1></header>
+  <main class="container">
+    <div>
+      <div class="post"><h2>Post 1</h2><p>Content of post 1.</p></div>
+      <div class="post"><h2>Post 2</h2><p>Content of post 2.</p></div>
+    </div>
+    <aside class="sidebar"><h3>Sidebar</h3><p>Extra info here.</p></aside>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medium Assignment 20 – Canvas</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header><h1>Canvas Drawing</h1></header>
+  <main>
+    <canvas id="myCanvas" width="300" height="200" style="border:1px solid #5cc8ff;"></canvas>
+    <script>
+      let c = document.getElementById("myCanvas");
+      let ctx = c.getContext("2d");
+      ctx.fillStyle = "#5cc8ff";
+      ctx.beginPath();
+      ctx.arc(150, 100, 50, 0, 2 * Math.PI);
+      ctx.fill();
+    </script>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+</body>
+</html>

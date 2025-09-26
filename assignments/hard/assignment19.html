@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 19 – Localization</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header><h1 id="title">Hello</h1></header>
+  <main>
+    <button onclick="setLang('en')">English</button>
+    <button onclick="setLang('ru')">Русский</button>
+    <button onclick="setLang('kg')">Кыргызча</button>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+
+  <script>
+    const texts={
+      en:"Hello",
+      ru:"Привет",
+      kg:"Салам"
+    };
+    function setLang(lang){
+      document.getElementById("title").textContent=texts[lang];
+    }
+  </script>
+</body>
+</html>

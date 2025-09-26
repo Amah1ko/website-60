@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 4 – Accessible Accordion</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    button { width:100%; text-align:left; padding:10px; border:none; background:#1a2438; color:#5cc8ff; cursor:pointer; margin:5px 0; }
+    .panel { display:none; padding:10px; background:#111a2e; }
+    button[aria-expanded="true"] + .panel { display:block; }
+  </style>
+</head>
+<body>
+  <header><h1>Accordion</h1></header>
+  <main>
+    <button aria-expanded="false" onclick="toggle(this)">Section 1</button>
+    <div class="panel">Content 1</div>
+    <button aria-expanded="false" onclick="toggle(this)">Section 2</button>
+    <div class="panel">Content 2</div>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+  <script>
+    function toggle(btn){
+      let expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", !expanded);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hard Assignment 17 – Custom File Upload</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    input[type="file"] { display:none; }
+    label { background:#5cc8ff; padding:10px 20px; border-radius:6px; cursor:pointer; color:#0b1220; font-weight:bold; }
+  </style>
+</head>
+<body>
+  <header><h1>Custom File Upload</h1></header>
+  <main>
+    <form>
+      <label for="fileUpload">Choose File</label>
+      <input type="file" id="fileUpload" onchange="alert(this.files[0].name)">
+    </form>
+  </main>
+  <footer><p>Student: Amal Kurbanov</p></footer>
+</body>
+</html>
